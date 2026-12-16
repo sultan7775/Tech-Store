@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر التقنية | من نحن</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-info fs-4" href="../index.html">
+          <i class="fa-solid fa-microchip ms-2"></i>متجر التقنية
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">المنتجات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn btn-outline-light btn-sm position-relative" onclick="showToast('لديك ' + $('#cartBadge').text() + ' منتجات في سلة التسوق.', 'info')">
+              <i class="fa-solid fa-cart-shopping"></i> السلة
+              <span id="cartBadge" class="badge bg-info text-dark rounded-pill me-1">0</span>
+            </button>
+            <a href="auth.html" class="btn btn-info btn-sm fw-bold">
+              <i class="fa-solid fa-user ms-1"></i> تسجيل الدخول
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section class="bg-white p-4 p-md-5 rounded-4 shadow-sm mb-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge bg-info text-dark mb-2">قصتنا ورؤيتنا</span>
+          <h1 class="fw-bold mb-3">نحن نربطك بمستقبل التكنولوجيا</h1>
+          <p class="text-muted lh-lg">
+            تأسس <strong>متجر التقنية (Tech-Store)</strong> ليكون منصة متخصصة في توفير أحدث الأجهزة الإلكترونية والملحقات الذكية بجودة موثوقة وأسعار تنافسية تناسب الطلاب والمحترفين.
+          </p>
+          <h5 class="fw-bold mt-4">أهدافنا الرئيسية (قائمة مرتبة):</h5>
+          <ol class="lh-lg text-secondary">
+            <li>توفير منتجات أصلية 100% من كبرى الشركات العالمية.</li>
+            <li>تقديم تجربة تسوق إلكترونية سهلة وسريعة ومتجاوبة مع كافة الأجهزة.</li>
+            <li>دعم العملاء بخدمات ما بعد البيع والضمان الفوري.</li>
+          </ol>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-3 bg-dark rounded-4 text-white text-center">
+            <h5 class="text-info mb-3"><i class="fa-solid fa-video ms-2"></i>فيديو تعريفي عن المتجر</h5>
+            <video class="w-100 rounded-3" controls poster="../images/slide1.svg">
+              <source src="../videos/promo.mp4" type="video/mp4">
+              متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <small class="text-secondary d-block mt-2">مجلد <code>videos/</code> مهيأ لاستقبال ملف الفيديو التعريفي <code>promo.mp4</code>.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-flex">
+      <div class="feature-card">
+        <h3 class="fw-bold text-primary">+5,000</h3>
+        <h6>عميل سعيد</h6>
+        <p class="small text-muted mb-0">ثقة متجددة في جودة منتجاتنا وخدماتنا.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="fw-bold text-primary">+120</h3>
+        <h6>منتج تقني</h6>
+        <p class="small text-muted mb-0">تشكيلة واسعة تغطي كافة الاحتياجات التقنية.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="fw-bold text-primary">24/7</h3>
+        <h6>خدمة العملاء</h6>
+        <p class="small text-muted mb-0">تواصل مستمر لحل أي استفسار تقني.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light pt-4 pb-3 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h5 class="text-info fw-bold"><i class="fa-solid fa-microchip ms-2"></i>متجر التقنية (Tech-Store)</h5>
+          <p class="small text-secondary mb-0">وجهتك الأولى لأحدث الأجهزة الذكية والإلكترونيات بضمان معتمد وأسعار تنافسية.</p>
+        </div>
+        <div class="col-md-6 text-md-start">
+          <a href="../index.html" class="text-light text-decoration-none ms-3 small">الرئيسية</a>
+          <a href="products.html" class="text-light text-decoration-none ms-3 small">المنتجات</a>
+          <a href="about.html" class="text-light text-decoration-none ms-3 small">من نحن</a>
+          <a href="contact.html" class="text-light text-decoration-none small">تواصل معنا</a>
+        </div>
+      </div>
+      <hr class="border-secondary my-3">
+      <div class="text-center small text-secondary">
+        جميع الحقوق محفوظة &copy; 2026 متجر التقنية | مشروع مقرر تصميم الويب (Web Design)
+      </div>
+    </div>
+  </footer>
+
+  <!-- حاوية إشعارات Toast Notification -->
+  <div id="toastContainer" class="toast-container position-fixed bottom-0 start-0 p-3" style="z-index: 1090;"></div>
+
+  <!-- نافذة Modal الديناميكية لـ Ajax -->
+  <div class="modal fade" id="dynamicAjaxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="dynamicModalTitle">عنوان النافذة</h5>
+          <button type="button" class="btn-close btn-close-white ms-0 me-auto" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="dynamicModalBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

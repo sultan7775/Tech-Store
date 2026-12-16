@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر التقنية | الرئيسية</title>
+  <!-- Bootstrap 5 RTL -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-info fs-4" href="index.html">
+          <i class="fa-solid fa-microchip ms-2"></i>متجر التقنية
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="html/products.html">المنتجات</a></li>
+            <li class="nav-item"><a class="nav-link" href="html/about.html">من نحن</a></li>
+            <li class="nav-item"><a class="nav-link" href="html/contact.html">تواصل معنا</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn btn-outline-light btn-sm position-relative" onclick="showToast('لديك ' + $('#cartBadge').text() + ' منتجات في سلة التسوق.', 'info')">
+              <i class="fa-solid fa-cart-shopping"></i> السلة
+              <span id="cartBadge" class="badge bg-info text-dark rounded-pill me-1">0</span>
+            </button>
+            <a href="html/auth.html" class="btn btn-info btn-sm fw-bold">
+              <i class="fa-solid fa-user ms-1"></i> تسجيل الدخول
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <!-- قسم شريط العرض المتحرك WowSlider (المتطلب رقم 7) -->
+    <section class="mb-5">
+      <div id="wowslider-container1" class="wowslider-wrapper">
+        <div class="ws-slide active">
+          <img src="images/slide1.svg" alt="أحدث أجهزة اللابتوب">
+          <div class="ws-caption">
+            <h3 class="fw-bold mb-1">أحدث أجهزة اللابتوب لعام 2026</h3>
+            <p class="mb-0 small">قوة الأداء وأناقة التصميم في مكان واحد.</p>
+          </div>
+        </div>
+        <div class="ws-slide">
+          <img src="images/slide2.svg" alt="سماعات NovaSound">
+          <div class="ws-caption">
+            <h3 class="fw-bold mb-1">سماعات NovaSound X1 الاحترافية</h3>
+            <p class="mb-0 small">عزل ضوضاء ذكي وتجربة صوتية غامرة.</p>
+          </div>
+        </div>
+        <div class="ws-slide">
+          <img src="images/slide3.svg" alt="عروض الموسم">
+          <div class="ws-caption">
+            <h3 class="fw-bold mb-1">عروض الموسم الذهبية بخصم 20%</h3>
+            <p class="mb-0 small">احصل على كود الخصم الفوري الآن.</p>
+          </div>
+        </div>
+        <div class="ws-controls">
+          <button id="wsPrev" title="السابق"><i class="fa-solid fa-chevron-right"></i></button>
+          <button id="wsNext" title="التالي"><i class="fa-solid fa-chevron-left"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المميزات باستخدام Flexbox (المتطلب رقم 8) -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-4 text-center">لماذا تختار متجر التقنية؟</h2>
+      <div class="features-flex">
+        <div class="feature-card">
+          <i class="fa-solid fa-truck-fast fa-2x text-primary mb-3"></i>
+          <h4 class="fw-bold">توصيل سريع وآمن</h4>
+          <p class="text-muted mb-0">شحن لكافة المحافظات خلال 24 إلى 48 ساعة مع تغليف آمن.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fa-solid fa-shield-halved fa-2x text-primary mb-3"></i>
+          <h4 class="fw-bold">ضمان ذهبي معتمد</h4>
+          <p class="text-muted mb-0">جميع أجهزتنا أصلية 100% ومشمولة بضمان الوكيل لمدة عامين.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fa-solid fa-headset fa-2x text-primary mb-3"></i>
+          <h4 class="fw-bold">دعم فني متواصل</h4>
+          <p class="text-muted mb-0">فريق هندسي جاهز للإجابة عن استفساراتك ومساعدتك في الاختيار.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المنتجات المميزة + نافذتان Modal عبر Ajax (المتطلب رقم 11) -->
+    <div class="row g-4">
+      <section class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="fw-bold mb-0">أبرز المنتجات التقنية</h2>
+          <a href="html/products.html" class="btn btn-outline-primary btn-sm">عرض جميع المنتجات</a>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <img src="images/headphone.svg" alt="سماعة NovaSound X1">
+            <div class="p-3">
+              <h5 class="fw-bold">سماعة NovaSound X1</h5>
+              <p class="text-muted small">سماعة لاسلكية بعزل نشط للضوضاء وبطارية 40 ساعة.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-primary fs-5">$120</span>
+                <div class="d-flex gap-1">
+                  <!-- نافذة Modal الأولى عبر Ajax -->
+                  <button class="btn btn-outline-dark btn-sm ajax-modal-btn"
+                          data-url="html/modals/product-modal.html"
+                          data-title="تفاصيل المنتج (Ajax)">
+                    التفاصيل
+                  </button>
+                  <button class="btn btn-primary btn-sm add-to-cart-btn" data-name="سماعة NovaSound X1">
+                    <i class="fa-solid fa-cart-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/laptop.svg" alt="لابتوب ProBook X15">
+            <div class="p-3">
+              <h5 class="fw-bold">لابتوب ProBook X15</h5>
+              <p class="text-muted small">أداء مثالي للبرمجة والتصميم بشاشة عالية الدقة.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-primary fs-5">$890</span>
+                <button class="btn btn-primary btn-sm add-to-cart-btn" data-name="لابتوب ProBook X15">
+                  أضف للسلة <i class="fa-solid fa-cart-plus me-1"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/watch.svg" alt="ساعة TechWatch Ultra">
+            <div class="p-3">
+              <h5 class="fw-bold">ساعة TechWatch Ultra</h5>
+              <p class="text-muted small">تتبع اللياقة البدنية ونبضات القلب مع مقاومة الماء.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-primary fs-5">$180</span>
+                <button class="btn btn-primary btn-sm add-to-cart-btn" data-name="ساعة TechWatch Ultra">
+                  أضف للسلة <i class="fa-solid fa-cart-plus me-1"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- الشريط الجانبي الدلالي aside (المتطلب رقم 3) -->
+      <aside class="col-lg-3">
+        <div class="bg-dark text-white p-4 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+          <div>
+            <span class="badge bg-warning text-dark mb-2">عرض خاص</span>
+            <h4 class="fw-bold">هدية زوار المتجر!</h4>
+            <p class="small text-light opacity-75">اضغط على الزر بالأسفل لجلب كود الخصم الحصري عبر تقنية Ajax وتفعيله في طلبك القادم.</p>
+          </div>
+          <!-- نافذة Modal الثانية عبر Ajax -->
+          <button class="btn btn-info fw-bold w-100 mt-3 ajax-modal-btn"
+                  data-url="html/modals/offer-modal.html"
+                  data-title="قسيمة الخصم الحصرية (Ajax)">
+            <i class="fa-solid fa-ticket ms-1"></i> احصل على كود الخصم
+          </button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light pt-4 pb-3 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h5 class="text-info fw-bold"><i class="fa-solid fa-microchip ms-2"></i>متجر التقنية (Tech-Store)</h5>
+          <p class="small text-secondary mb-0">وجهتك الأولى لأحدث الأجهزة الذكية والإلكترونيات بضمان معتمد وأسعار تنافسية.</p>
+        </div>
+        <div class="col-md-6 text-md-start">
+          <a href="index.html" class="text-light text-decoration-none ms-3 small">الرئيسية</a>
+          <a href="html/products.html" class="text-light text-decoration-none ms-3 small">المنتجات</a>
+          <a href="html/about.html" class="text-light text-decoration-none ms-3 small">من نحن</a>
+          <a href="html/contact.html" class="text-light text-decoration-none small">تواصل معنا</a>
+        </div>
+      </div>
+      <hr class="border-secondary my-3">
+      <div class="text-center small text-secondary">
+        جميع الحقوق محفوظة &copy; 2026 متجر التقنية | مشروع مقرر تصميم الويب (Web Design)
+      </div>
+    </div>
+  </footer>
+
+  <!-- حاوية إشعارات Toast Notification -->
+  <div id="toastContainer" class="toast-container position-fixed bottom-0 start-0 p-3" style="z-index: 1090;"></div>
+
+  <!-- نافذة Modal الديناميكية لـ Ajax -->
+  <div class="modal fade" id="dynamicAjaxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="dynamicModalTitle">عنوان النافذة</h5>
+          <button type="button" class="btn-close btn-close-white ms-0 me-auto" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="dynamicModalBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

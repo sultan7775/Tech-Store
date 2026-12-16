@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#grad)"/>
+  <circle cx="680" cy="90" r="140" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="120" cy="380" r="180" fill="rgba(255,255,255,0.05)"/>
+  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Tahoma, Arial, sans-serif" font-size="34" font-weight="bold">سماعة NovaSound X1</text>
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="#e2e8f0" font-family="Tahoma, Arial, sans-serif" font-size="20">بلوتوث 5.4 + عزل ضوضاء ANC</text>
+</svg>
